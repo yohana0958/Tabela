@@ -1,0 +1,85 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family:'Times New Roman', Times, serif;
+    background-color: #ffffff; 
+}
+
+
+table {
+    width: 90%;
+    margin: 50px auto;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+
+.cabeçalho th {
+    background-color: #d6d6d6; 
+    color: #000000;
+    font-size: 1.2em;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.cabeçalho th:nth-child(2) {
+    background-color: #4d4d4d;
+    color: #ffffff; 
+}
+
+.cabeçalho th:nth-child(3) {
+    background-color: #d94f4f; 
+    color: #ffffff;
+
+}
+
+.cabeçalho th:nth-child(4) {
+    background-color: #2cb67d; 
+    color: #ffffff;
+}
+
+
+table tr td, table tr th {
+    border: 1px solid #ececec;
+    padding: 15px;
+    text-align: center;
+}
+
+button {
+    padding: 10px 20px;
+    font-weight: bold;
+    border: none;
+    color: #ffffff;
+    background-color: transparent;
+    cursor: default;
+}
+
+
+.linha6 td:nth-child(2) button {
+    background-color: #ffffff; 
+    color: rgb(92, 12, 92);
+    border:#000000 1px solid;}
+
+.linha6 td:nth-child(3) button {
+    background-color: #d94f4f; 
+    border: #000000 1px solid;
+     
+}
+
+.linha6 td:nth-child(4) button {
+    background-color: #2cb67d; 
+    color: rgb(92, 12, 92);
+    border: #000000 1px solid;
+}
+.linha1 td:nth-child(3),
+.linha2 td:nth-child(3),
+.linha3 td:nth-child(3),
+.linha4 td:nth-child(3),
+.linha5 td:nth-child(3),
+.linha6 td:nth-child(3) {
+    background-color: #d3d3d3; 
+    color: #000000;
+}

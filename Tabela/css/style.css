@@ -1,0 +1,24 @@
+.table{
+    border-collapse: collapse;
+    gap: 150%;
+}
+body{ 
+    background-color: plum;
+    margin: 180px auto;
+    margin-left: 600px;
+}
+.cabeçalho{
+    background-color: rgb(216, 59, 216);
+    color: white;
+}
+.linha1{
+    background-color: rgb(255, 255, 255);
+}
+.linha2{
+    background-color: rgb(253, 253, 253);
+}
+th, td{
+    border: 1px solid black;
+    padding: 10px;
+    text-align: center;
+}
